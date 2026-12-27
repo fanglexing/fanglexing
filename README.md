@@ -1,7 +1,11 @@
-<img src="./terminal.svg" width="100%" alt="fanglexing 的终端，当前目录是 agent-loom，分支是 master。右边是月下的楼阁。">
+<p align="right">
+  <strong>English</strong> · <a href="https://github.com/fanglexing/fanglexing/blob/main/README.zh-CN.md">简体中文</a>
+</p>
 
-最近在写 [AgentLoom](https://github.com/fanglexin/agent-loom)。不想再给 Codex 和 Claude Code 当剪贴板了。
+<img src="./terminal.svg" width="100%" alt="fanglexing’s terminal in agent-loom on the master branch, beside a moonlit pavilion.">
 
-在本地画一张流程图，谁改代码、谁来审、哪一步停下来等我看，都能自己定。
+Lately I’ve been working on [AgentLoom](https://github.com/fanglexing/agent-loom). I got tired of being the clipboard between Codex and Claude Code.
 
-[`README.zh-CN.md`](https://github.com/fanglexin/agent-loom/blob/master/README.zh-CN.md) · [`docs/`](https://github.com/fanglexin/agent-loom/tree/master/docs)
+I sketch out the workflow on my own machine, pick who writes the code and who reviews it, and decide where I want to step in.
+
+[Quick start](https://github.com/fanglexing/agent-loom#quick-start) · [Docs](https://github.com/fanglexing/agent-loom/tree/master/docs)
